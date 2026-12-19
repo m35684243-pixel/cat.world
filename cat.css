@@ -1,0 +1,322 @@
+body.day-mode {
+  background-color: #F5EBDD !important;
+  color: #3B2A20 !important;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ /* تنظیمات کلی صفحه */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background-color: #202020;
+    color: #171717;
+}
+
+/* سربرگ سایت */
+header {
+    background-color: #FF8A00;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+/* منوی سایت */
+nav {
+    background-color: #171717;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: #FF8A00;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* بخش‌های اصلی */
+section {
+    background-color: #f06f14;
+    margin: 25px auto;
+    padding: 30px;
+    width: 85%;
+    border-radius: 15px;
+}
+
+/* پایین سایت */
+footer {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+footer{
+background-color: #171717;
+    color: #F06F14;
+    text-align: center;
+    direction: rtl;
+    padding: 35px 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+footer a:hover {
+    color: #F06F14;
+}
+.hero {
+    text-align: center;
+    direction: rtl;
+}
+
+.hero h1 {
+    color: #F06F14;
+    font-size: 32px;
+}
+
+.hero img {
+    width: 80%;
+    max-width: 700px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+    .hero {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    direction: rtl;
+    padding: 100px 20px;
+    background:
+        linear-gradient(
+            rgba(32, 32, 32, 0.35),
+            rgba(32, 32, 32, 0.65)
+        ),
+        url("Screenshot 2026-12-19 003404.jpg") center/cover no-repeat;
+
+    border-radius: 20px;
+    color: #F06F14;
+}
+
+/* محو شدن لبه های عکس */
+.hero {
+    mask-image: radial-gradient(
+        ellipse,
+        black 55%,
+        transparent 100%
+    );
+}
+/* چیدمان کارت های گربه ها */
+.cats-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* ظاهر کارت ها */
+.cat-card {
+    background-color: #303030;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+    padding-bottom: 20px;
+}
+
+/* اندازه یکسان عکس ها */
+.cat-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+/* عنوان کارت */
+.cat-card h3 {
+    color: #F06F14;
+}
+/* بخش بازشونده نژادها */
+
+#breeds details {
+    background-color: #000000;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+#breeds summary {
+    color: #F06F14;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: right;
+}
+
+#breeds .cats-container {
+    margin-top: 25px;
+}
+#facts details {
+  background-color: #000000;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+#facts summary {
+  color: #F06F14;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: right;
+}
+
+#facts details p {
+  color: white;
+  line-height: 2;
+  text-align: right;
+  margin-top: 15px;
+}
+#theme-toggle {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 50%;
+  background-color: #F06F14;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+/* تم روز */
+body.day-mode {
+  background-color: #F5EBDD;
+  color: #3B2A20;
+}
+
+/* هدر */
+body.day-mode header {
+  background-color: #E8D5BD;
+  color: #3B2A20;
+}
+
+/* منو */
+body.day-mode nav {
+  background-color: #8B5E3C;
+}
+
+
+/* بخش‌های سایت */
+body.day-mode section {
+  background-color: #F5EBDD;
+  color: #3B2A20;
+}
+
+/* کارت‌های نژاد */
+body.day-mode .cat-card {
+  background-color: #E8D5BD;
+  color: #3B2A20;
+}
+
+/* عنوان کارت‌ها */
+body.day-mode .cat-card h3 {
+  color: #8B5E3C;
+}
+
+/* حقایق جالب */
+body.day-mode #facts details {
+  background-color: #E8D5BD;
+  color: #3B2A20;
+}
+
+body.day-mode #facts summary {
+  color: #8B5E3C;
+}
+
+body.day-mode #facts details p {
+  color: #3B2A20;
+}
+
+/* بخش نژادها */
+body.day-mode #breeds details {
+  background-color: #E8D5BD;
+}
+
+body.day-mode #breeds summary {
+  color: #8B5E3C;
+}
+
+/* فوتر */
+body.day-mode footer {
+  background-color: #8B5E3C;
+  color: #F5EBDD;
+}
+
+/* دکمه تغییر تم */
+body.day-mode #theme-toggle {
+  background-color: #8B5E3C;
+}
+/* رنگ نوشته‌های منو در تم روز */
+body.day-mode nav a {
+  color: #F5EBDD;
+}
+
+/* رنگ نوشته‌ها هنگام رفتن موس روی منو */
+body.day-mode nav a:hover {
+  color: #3B2A20;
+}
+/* رنگ نوشته‌های بخش اول در تم روز */
+body.day-mode .hero h1,
+body.day-mode .hero p {
+  color: #3B2A20;
+}
+body.day-mode {
+  background-color: #F5EBDD !important;
+  color: #3B2A20 !important;
+}
+html body.day-mode {
+  background: #F5EBDD !important;
+  color: #3B2A20 !important;
+}
+
+html body.day-mode header,
+html body.day-mode section,
+html body.day-mode .hero {
+  background-color: #F5EBDD !important;
+}
+
+html body.day-mode nav,
+html body.day-mode footer {
+  background-color: #8B5E3C !important;
+}
+
+html body.day-mode .cat-card,
+html body.day-mode #facts details {
+  background-color: #E8D5BD !important;
+  color: #3B2A20 !important;
+}
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
